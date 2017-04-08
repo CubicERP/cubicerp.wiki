@@ -18,4 +18,4 @@ Apps
 
 Community Portal
 ================
-Join us and send your ideas http://cubicerp.com/comunidad
+Join us and send your ideas http://cubicerp.com/community
