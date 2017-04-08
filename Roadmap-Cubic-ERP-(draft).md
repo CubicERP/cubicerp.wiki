@@ -5,14 +5,16 @@ Roadmap 2018
 Core
 ----
 - Support data base schemas
+- Login restricted by MAC address
 
 GUI
 ---
+- Camera widget support
 - Youtube integration
 
 Apps
 ------------
-- HR: Attendance interfaz
+- HR: Multiple attendance register in a single client
 
 Community Portal
 ================
