@@ -11,6 +11,7 @@ GUI
 ---
 - Camera widget support
 - Youtube integration
+- Hangout integration
 
 Apps
 ------------
