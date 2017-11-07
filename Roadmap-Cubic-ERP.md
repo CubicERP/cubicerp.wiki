@@ -9,7 +9,7 @@ Fork from Odoo v11
   (according to https://www.gnu.org/licenses/gpl-faq.html#AllCompatibility )
 - Branding
 - Publish alpha version under https://github.com/CubicERP/cubicerp/tree/trunk
-(Done 100%)
+* (Done 100%)
 
 Features inherited from Odoo 11
 -------------------------------
