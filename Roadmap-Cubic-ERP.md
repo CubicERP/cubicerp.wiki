@@ -1,7 +1,7 @@
 Welcome to Cubic ERP project, we are working hard to obtain a great product !!
 
-Roadmap: CubicERP v2018.0
-=========================
+Roadmap: version 2018.0
+=======================
 
 Fork from Odoo v11
 ------------------
