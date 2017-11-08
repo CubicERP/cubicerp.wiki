@@ -29,8 +29,8 @@ New Features
 
 Community
 =========
-Join us and send your ideas http://cubicerp.com/community
-Mailing List https://groups.google.com/forum/#!forum/cubicerp
+- Join us and send your ideas http://cubicerp.com/community
+- Mailing List https://groups.google.com/forum/#!forum/cubicerp
 
-    Notes:
-    [1] https://www.odoo.com/groups/community-59/community-32621447
+Notes:
+- [1] https://www.odoo.com/groups/community-59/community-32621447
