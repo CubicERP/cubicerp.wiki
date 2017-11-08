@@ -5,6 +5,8 @@ Roadmap: version 2018.0
 
 Our main target reach and overcome the Odoo Enterprise features, according Fabien Pinckaers comment [1] Odoo EE is focused in accounting and has 20% more functionality than Odoo CE. Then our effort will focused on accounting and give back to the community this 20% of extra functionality, all in AGPL licence.
 
+The Developers MeetUp 2018, is an event to make a new version of Cubic ERP. We invite you to join us in this great event to be held in January 2018.
+
 Fork from Odoo v11
 ------------------
 - Fork Odoo 11.0 repository and publish under AGPL licence, according to GNU compatibility matriz [2].
@@ -21,13 +23,9 @@ Features inherited from Odoo 11
 New Features
 ------------
 1. Accounting
-    1. module: account_accountant, 
-    to full accounting functionality hidden in Odoo CE.
-    2. module: account_period, 
-    allow accounting fiscal periods, with opening journal entries.
-    3. module: account_report, 
-    like to account financial reports available on CubicERP 9.x [4]
-2. Localization
+    1. module: account_accountant, to show full accounting functionality hidden in Odoo CE.
+    2. module: account_period, allow accounting fiscal periods, with opening journal entries.
+    3. module: account_report, like to account financial reports available on CubicERP 9.x [4]
 2. Subscription
 3. Helpdesk
 4. VoIP
