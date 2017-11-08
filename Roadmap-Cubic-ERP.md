@@ -24,7 +24,7 @@ New Features
 ------------
 1. Accounting
     1. module: account_accountant, to show full accounting functionality hidden in Odoo CE.
-    2. module: account_period, allow accounting fiscal periods, with opening journal entries.
+    2. module: account_period, allow accounting fiscal periods.
     3. module: account_report, like to account financial reports available on CubicERP 9.x [5]
 2. Subscription
 2. Quality Control
