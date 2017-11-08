@@ -9,7 +9,7 @@ The Developers MeetUp 2018, is an event to make a new version of Cubic ERP. We i
 
 Fork from Odoo v11
 ------------------
-- Fork Odoo 11.0 repository and publish under AGPL licence, according to GNU compatibility matriz [2].
+- Fork Odoo 11.0 repository and publish under AGPL licence, according to GNU compatibility matrix [2].
 - Branding
 - Publish alpha version under Cubic ERP repository trunk branch [4]
 * (Done 100%)
