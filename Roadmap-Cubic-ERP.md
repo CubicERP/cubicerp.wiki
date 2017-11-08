@@ -12,7 +12,7 @@ Fork from Odoo v11
 - Fork Odoo 11.0 repository and publish under AGPL licence, according to GNU compatibility matrix [2].
 - Branding
 - Publish alpha version under Cubic ERP repository trunk branch [4]
-* (Done 100%)
+* (Done 100%: https://github.com/CubicERP/cubicerp/tree/trunk)
 
 Features inherited from Odoo 11
 -------------------------------
