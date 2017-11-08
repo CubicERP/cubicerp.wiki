@@ -21,9 +21,12 @@ Features inherited from Odoo 11
 New Features
 ------------
 1. Accounting
-    1. module: account_accountant, to full accounting functionality hidden in Odoo CE.
-    2. module: account_period, allow accounting fiscal periods, with opening journal entries.
-    3. module: account_report, like to account financial reports available on CubicERP 9.x [4]
+    1. module: account_accountant, 
+       to full accounting functionality hidden in Odoo CE.
+    2. module: account_period, 
+       allow accounting fiscal periods, with opening journal entries.
+    3. module: account_report, 
+       like to account financial reports available on CubicERP 9.x [4]
 2. Localization
 2. Subscription
 3. Helpdesk
