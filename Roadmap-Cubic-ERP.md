@@ -7,10 +7,9 @@ Our main target reach and overcome the Odoo Enterprise features, according Fabie
 
 Fork from Odoo v11
 ------------------
-- Fork Odoo 11.0 repository and publish under AGPL licence 
-  (according to https://www.gnu.org/licenses/gpl-faq.html#AllCompatibility )
+- Fork Odoo 11.0 repository and publish under AGPL licence, according to GNU compatibility matriz [2].
 - Branding
-- Publish alpha version under https://github.com/CubicERP/cubicerp/tree/trunk
+- Publish alpha version under Cubic ERP repository trunk branch [3]
 * (Done 100%)
 
 Features inherited from Odoo 11
@@ -22,6 +21,9 @@ Features inherited from Odoo 11
 New Features
 ------------
 1. Accounting
+    1. module: account_accountant, to full accounting functionality hidden in Odoo CE.
+    2. module: account_period, allow accounting fiscal periods, with opening journal entries.
+    3. module: account_report, like to account financial reports available on CubicERP 9.x [4]
 2. Localization
 2. Subscription
 3. Helpdesk
@@ -34,3 +36,6 @@ Community
 
 Notes:
 - [1] https://www.odoo.com/groups/community-59/community-32621447
+- [2] https://www.gnu.org/licenses/gpl-faq.html#AllCompatibility
+- [3] https://github.com/CubicERP/cubicerp/tree/trunk
+- [4] https://github.com/CubicERP/cubicerp/tree/master
