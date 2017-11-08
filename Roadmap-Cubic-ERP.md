@@ -15,7 +15,7 @@ Fork from Odoo v11
 
 Features inherited from Odoo 11
 -------------------------------
-- Python 3.6 and full featured to new API
+- Python 3 and full featured to new API
 - GUI 3x Faster rewritten from scratch
 - Full features list https://www.odoo.com/page/odoo-11-release-notes (exclude enterprise tag)
 
