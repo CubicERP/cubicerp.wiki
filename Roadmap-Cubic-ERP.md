@@ -20,8 +20,8 @@ Features inherited from Odoo 11
 - GUI 3x Faster rewritten from scratch
 - Full features list in Odoo 11 release notes excluding enterprise tag [3]
 
-New Features
-------------
+New Modules
+-----------
 1. Accounting
     1. module: account_accountant, to show full accounting functionality hidden in Odoo CE.
     2. module: account_period, allow accounting fiscal periods.
