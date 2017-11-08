@@ -33,6 +33,8 @@ New Modules
 2. Stock Barcode
 3. Helpdesk
 3. Product Lifecycle
+3. Employee Appraisals
+    1. module: hr_appraisals, migration from old v8 hr_evaluation [6]
 4. VoIP
 
 Community
@@ -46,3 +48,4 @@ Notes:
 - [3] https://www.odoo.com/page/odoo-11-release-notes
 - [4] https://github.com/CubicERP/cubicerp/tree/trunk
 - [5] https://github.com/CubicERP/cubicerp/tree/master
+- [6] https://github.com/CubicERP/cubicerp/blob/master/addons/hr_evaluation
