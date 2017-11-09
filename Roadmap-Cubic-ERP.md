@@ -23,7 +23,7 @@ Features inherited from Odoo 11
 New Modules
 -----------
 1. Accounting
-    1. module: account_accountant, to show full accounting functionality hidden in Odoo CE.
+    1. module: account_accountant, to show full accounting functionality hidden in Odoo CE. (Done, available on [4] and [7])
     2. module: account_period, allow accounting fiscal periods.
     3. module: account_report, like to account financial reports available on CubicERP 9.x [5]
 2. Subscription
@@ -49,3 +49,4 @@ Notes:
 - [4] https://github.com/CubicERP/cubicerp/tree/trunk
 - [5] https://github.com/CubicERP/cubicerp/tree/master
 - [6] https://github.com/CubicERP/cubicerp/blob/master/addons/hr_evaluation
+- [7] https://github.com/CubicERP/apps/tree/11.0
