@@ -34,7 +34,7 @@ New Modules
 3. Helpdesk
 3. Product Lifecycle
 3. Employee Appraisals
-    1. module: hr_appraisals, migration from old v8 hr_evaluation [6]
+    1. module: hr_appraisals, porting from old v8 hr_evaluation [6]
 4. VoIP
 
 Community
