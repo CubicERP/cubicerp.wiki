@@ -19,6 +19,7 @@ Features inherited from Odoo 11
 - Python 3 and full featured to new API
 - GUI 3x Faster rewritten from scratch
 - Full features list in Odoo 11 release notes excluding enterprise tag [3]
+- Check Odoo 11 vs Cubic ERP [8]
 
 New Modules
 -----------
@@ -50,3 +51,4 @@ Notes:
 - [5] https://github.com/CubicERP/cubicerp/tree/master
 - [6] https://github.com/CubicERP/cubicerp/blob/master/addons/hr_evaluation
 - [7] https://github.com/CubicERP/apps/tree/11.0
+- [8] https://docs.google.com/spreadsheets/d/1wtsMpnigt4ItSmJRGyIbCxMQ53ZP-q8QlwQR_LZTsYg/edit?usp=sharing
