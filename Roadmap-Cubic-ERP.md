@@ -26,7 +26,14 @@ New Modules
 1. Accounting
     1. module: account_accountant, to show full accounting functionality hidden in Odoo CE. (Done, available on [4] and [7])
     2. module: account_period, allow accounting fiscal periods.
-    3. module: account_report, like to account financial reports available on CubicERP 9.x [5]
+    3. module: account_report:
+        1. Ledger Report (Done, available on [4] and [7])
+        2. Partner Ledger
+        3. Aged Partner Balance
+        4. Trial Balance
+        5. Balance Sheet
+        6. Profit and Loss
+    4. module: account_followup
 2. Subscription
 2. Quality Control
 2. Project Forecast
