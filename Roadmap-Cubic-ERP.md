@@ -7,7 +7,7 @@ Developers confirmed :
 - Cubic ERP (Peru)
 - Yaltik (France)
 
-Dates: 
+Dates : 
 - from 4th to 8th of June 2018 (Module Integrations)
 - from 11 to 15 of June 2018 (Releasing)
 
