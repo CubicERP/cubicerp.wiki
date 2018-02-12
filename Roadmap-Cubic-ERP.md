@@ -1,5 +1,15 @@
 Welcome to Cubic ERP project, we are working hard to obtain a great product !!
 
+Developer's MeetUp 2018
+=======================
+Developers confirmed :
+- DeSoft (Cuba)
+- Cubic ERP (Peru)
+- Yaltik (France)
+Dates: 
+- from 4th to 8th of June 2018 (Module Integrations)
+- from 11 to 15 of June 2018 (Releasing)
+
 Roadmap: version 2018.0
 =======================
 
@@ -34,7 +44,7 @@ New Modules
         5. Balance Sheet
         6. Profit and Loss
     4. module: account_followup
-2. Subscription
+2. Subscription (In Progress)
 2. Quality Control
 2. Project Forecast
 2. Maintenance
@@ -44,6 +54,7 @@ New Modules
 3. Employee Appraisals
     1. module: hr_appraisals, porting from old v8 hr_evaluation [6]
 4. VoIP
+5. Mobile time sheet entry tool (Android/IOS App)
 
 Community
 =========
