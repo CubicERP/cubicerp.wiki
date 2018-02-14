@@ -61,6 +61,7 @@ Community
 =========
 - Join us and send your ideas http://cubicerp.com/community
 - Mailing List https://groups.google.com/forum/#!forum/cubicerp
+- Demo v2018: https://v2018.cubicerp.com - User: demo, Pswd: demo
 
 Notes:
 - [1] https://www.odoo.com/groups/community-59/community-32621447
@@ -71,4 +72,3 @@ Notes:
 - [6] https://github.com/CubicERP/cubicerp/blob/master/addons/hr_evaluation
 - [7] https://github.com/CubicERP/apps/tree/11.0
 - [8] https://docs.google.com/spreadsheets/d/1wtsMpnigt4ItSmJRGyIbCxMQ53ZP-q8QlwQR_LZTsYg/edit?usp=sharing
-- [9] https://v2018.cubicerp.com - User: demo, Pswd: demo
