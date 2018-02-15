@@ -68,6 +68,7 @@ Community
 =========
 - Join us and send your ideas http://cubicerp.com/community
 - Mailing List https://groups.google.com/forum/#!forum/cubicerp
+- Developers Talk Gitter: https://gitter.im/CubicERP/
 - Demo: https://v2018.cubicerp.com - User: demo, Pswd: demo
 
 Notes:
