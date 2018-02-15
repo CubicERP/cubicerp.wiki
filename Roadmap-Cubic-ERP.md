@@ -55,7 +55,13 @@ New Modules
 3. Employee Appraisals
     1. module: hr_appraisals, porting from old v8 hr_evaluation [6]
 4. VoIP
+
+Mobile Apps
+-----------
 5. Mobile time sheet entry tool (Android/IOS App)
+
+GUI
+---
 6. Improve look and feel (like to Flectra)
 
 Community
