@@ -58,11 +58,11 @@ New Modules
 
 Mobile Apps
 -----------
-5. Mobile time sheet entry tool (Android/IOS App)
+1. Mobile time sheet entry tool (Android/IOS App)
 
 GUI
 ---
-6. Improve look and feel (like to Flectra)
+1. Improve look and feel (like to Flectra)
 
 Community
 =========
