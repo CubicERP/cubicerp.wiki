@@ -32,8 +32,8 @@ Features inherited from Odoo 11
 - Full features list in Odoo 11 release notes excluding enterprise tag [3]
 - Check Odoo 11 vs Cubic ERP [8]
 
-New Modules
------------
+Application Modules
+-------------------
 1. Accounting
     1. module: account_accountant, to show full accounting functionality hidden in Odoo CE. (Done, available on [4] and [7])
     2. module: account_period, allow accounting fiscal periods.
@@ -63,6 +63,10 @@ Mobile Apps
 GUI
 ---
 1. Improve look and feel (like to Flectra)
+
+Cloud Services
+--------------
+1. Web Tables
 
 Community
 =========
