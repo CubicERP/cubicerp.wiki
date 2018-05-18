@@ -35,10 +35,10 @@ Features inherited from Odoo 11
 Application Modules
 -------------------
 1. Accounting
-    1. module: account_accountant, to show full accounting functionality hidden in Odoo CE. (Done, available on [4] and [7])
-    2. module: account_period, allow accounting fiscal periods.
+    1. module: account_accountant, to show full accounting functionality hidden in Odoo CE. (Done by CubicERP, available on [4] and [7])
+    2. module: account_period, allow accounting fiscal periods. (Nope Sorry)
     3. module: account_report:
-        1. Ledger Report (Done, available on [4] and [7])
+        1. Ledger Report (Done by CubicERP, available on [4] and [7])
         2. Partner Ledger
         3. Aged Partner Balance
         4. Trial Balance
@@ -46,7 +46,7 @@ Application Modules
         6. Profit and Loss
     4. module: account_followup
 2. Subscription (In Progress)
-2. Quality Control
+2. Quality Control (Done by CubicERP)
 2. Project Forecast
 2. Maintenance
 2. Stock Barcode
@@ -54,7 +54,7 @@ Application Modules
 3. Product Lifecycle
 3. Employee Appraisals
     1. module: hr_appraisals, porting from old v8 hr_evaluation [6]
-4. VoIP
+4. VoIP (In Progress)
 
 Mobile Apps
 -----------
