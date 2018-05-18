@@ -63,6 +63,8 @@ Mobile Apps
 GUI
 ---
 1. Improve look and feel (like to Flectra)
+2. Refresh button in forms (like to CubicERP v9.2)
+2. Translate labels one-by-one by pop up JS dialog window in forms (like to CubicERP v9.2)
 
 Cloud Services
 --------------
